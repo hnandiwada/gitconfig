@@ -1,0 +1,11 @@
+[user]
+	name = Harsha Nandiwada
+	email = harsha@trackstarhq.com
+[alias]
+	co = checkout
+	cp = cherry-pick
+	recent = !git --no-pager log -n 5 --pretty=oneline --abbrev-commit --decorate --graph
+[core]
+	editor = nvim
+[pull]
+	rebase = true
